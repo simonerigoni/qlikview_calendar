@@ -26,8 +26,8 @@ The working days/non working days are based on Italian legislation (example for 
 
 This project uses Python 3.15 and the most important packages are:
 
-* [argparse](https://docs.python.org/3/library/argparse.html)
-* [holidays](https://pypi.org/project/holidays/)
+- [argparse](https://docs.python.org/3/library/argparse.html)
+- [holidays](https://pypi.org/project/holidays/)
 
 For the report I have used [QlikView](https://www.qlik.com/us/products/qlikview) version 12.50.20200.0
 
@@ -87,7 +87,7 @@ Of course it is possible to play around with the filters and check how the count
 
 In the [TODO.md](TODO.md) file you can find the list of tasks and ongoing activities.
 
-## Licensing and acknowledgements
+## Licensing and Acknowledgements
 
 Have a look at [LICENSE.md](LICENSE.md) and many thanks to the author this awesome [post](https://web.archive.org/web/20201028091338/https://community.qlik.com/t5/QlikView-Documents/How-to-create-a-Calendar/ta-p/1491361) from [mov](https://web.archive.org/web/20220519000915/https://community.qlik.com/t5/user/viewprofilepage/user-id/6636) on the [community.qlik.com](https://community.qlik.com) website.
 
