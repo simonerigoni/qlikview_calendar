@@ -1,4 +1,4 @@
-# QlikView Caledar
+# QlikView Calendar
 
 ## TODO
 
